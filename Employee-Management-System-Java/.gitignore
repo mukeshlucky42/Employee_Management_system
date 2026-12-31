@@ -1,0 +1,17 @@
+# Java compiled output
+out/
+*.class
+target/
+
+# Runtime employee data (may contain personal information)
+data/
+*.db
+
+# IDE/editor files
+.idea/
+.vscode/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
